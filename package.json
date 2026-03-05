@@ -43,5 +43,6 @@
 			"eslint --fix",
 			"prettier --write"
 		]
-	}
+	},
+	"packageManager": "pnpm@10.28.2"
 }

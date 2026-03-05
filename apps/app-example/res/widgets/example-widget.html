@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+		/>
+		<title>Example Widget</title>
+		<style>
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+	font-family: "Pretendard JP", "Pretendard", sans-serif, Arial;
+	color: #27262e;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+html {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	width: 100%;
+	background-color: rgba(0, 0, 0, 0.24);
+}
+
+body {
+	width: max-content;
+	height: max-content;
+}
+
+#main {
+	width: 320px;
+	height: max-content;
+}
+
+.card {
+	padding: 24px;
+	border-radius: 16px;
+	box-shadow: 0px 4px 8px 3px rgba(42, 39, 65, 0.1);
+	background: white;
+	text-align: center;
+}
+
+.card h2 {
+	font-size: 19px;
+	font-weight: 700;
+	margin-bottom: 12px;
+}
+
+.card p {
+	font-size: 14px;
+	line-height: 140%;
+	margin-bottom: 20px;
+}
+
+.button-primary {
+	display: flex;
+	height: 40px;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	border-radius: 8px;
+	background: #6758ff;
+	border: 1px solid rgba(28, 27, 31, 0.04);
+	cursor: pointer;
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.button-primary:hover {
+	background: #5246cc;
+}
+
+</style>
+	</head>
+	<body>
+		<div id="main">
+			<div class="card">
+				<h2 id="title">Hello!</h2>
+				<p id="message">This is an example widget.</p>
+				<button class="button-primary" onclick="handleConfirm()">Confirm</button>
+			</div>
+		</div>
+		<script>
+function t(e,n){window.parent.postMessage({type:e,...n},"*")}function i(e){t("WidgetRearrange",e)}function s(){window.parent.focus(),i({anchor:"middle",width:"0px",height:"0px"})}function d(){i({anchor:"middle",width:`${window.screen.availWidth*2}px`,height:`${window.screen.availHeight*2}px`})}function l(){return document.URL.includes("https://zep.us")?"https://cdn-static.zep.us/static/zep-script/css/typography.css":"https://cdn-static-stage.zep.us/static/zep-script/css/typography.css"}function o(){document.head.appendChild(Object.assign(document.createElement("link"),{rel:"stylesheet",type:"text/css",href:l()}))}o();window.addEventListener("message",(e)=>{let{type:n}=e.data;if(n==="init"){let a=document.getElementById("title"),m=document.getElementById("message");a.textContent=e.data.title??"Hello!",m.textContent=e.data.message??"This is an example widget.",d()}else if(n==="hide")s()});function c(){t("confirm"),s()}window.handleConfirm=c;
+
+</script>
+	</body>
+</html>

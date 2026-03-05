@@ -40,8 +40,7 @@ export default [
 				"error",
 				{
 					name: "console",
-					message:
-						"console is not available in ZEP-SCRIPT. Use ZEP logging mechanisms instead.",
+					message: "console is not available in ZEP-SCRIPT. Use ZEP logging mechanisms instead.",
 				},
 				{
 					name: "window",
