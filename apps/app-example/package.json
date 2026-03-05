@@ -1,0 +1,12 @@
+{
+	"name": "app-example",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"clean": "shx rm -f res/*.js",
+		"build": "npm run clean && webpack && zep-script archive && shx mv app-example.zepapp.zip ../../",
+		"pack": "webpack && zep-script archive",
+		"archive": "zep-script archive",
+		"deploy": "zep-script publish"
+	}
+}
