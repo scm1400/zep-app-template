@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-pnpm-lock.yaml
 
 # Build output
 dist/
@@ -9,6 +8,8 @@ out/
 *.min.js
 *.min.css
 *.zepapp.zip
+apps/*/res/main.js
+apps/*/res/widgets/*.html
 
 # Environment
 .env
@@ -34,3 +35,7 @@ Thumbs.db
 
 # Coverage
 coverage/
+
+# Claude Code / OMC
+.claude/
+.omc/

@@ -84,35 +84,6 @@ export default [
 					message: "Node.js global object is not available in ZEP-SCRIPT.",
 				},
 			],
-
-			"no-restricted-properties": [
-				"error",
-				{
-					object: "ScriptApp",
-					property: "onJoinPlayer",
-					message: "Only use in LifecycleManager.ts.",
-				},
-				{
-					object: "ScriptApp",
-					property: "onLeavePlayer",
-					message: "Only use in LifecycleManager.ts.",
-				},
-				{
-					object: "ScriptApp",
-					property: "onUpdate",
-					message: "Only use in LifecycleManager.ts.",
-				},
-				{
-					object: "ScriptApp",
-					property: "onDestroy",
-					message: "Only use in LifecycleManager.ts.",
-				},
-				{
-					object: "ScriptApp",
-					property: "onStart",
-					message: "Only use in LifecycleManager.ts.",
-				},
-			],
 		},
 	},
 	{

@@ -4,8 +4,9 @@
 	"private": true,
 	"scripts": {
 		"build": "turbo run build",
-		"build:widgets": "bun widgets/build.ts",
-		"build:widgets:watch": "bun --watch widgets/build.ts",
+		"dev:widgets": "vite --config widgets/vite.config.ts",
+		"build:widgets": "vite build --config widgets/vite.config.ts",
+		"preview:widgets": "vite preview --config widgets/vite.config.ts",
 		"lint:check": "eslint",
 		"lint:fix": "eslint --fix .",
 		"format:check": "prettier --check .",
@@ -17,6 +18,7 @@
 		"@babel/core": "^7.28.5",
 		"@babel/preset-typescript": "^7.28.5",
 		"@eslint/js": "^9.39.1",
+		"@preact/preset-vite": "^2.10.3",
 		"@typescript-eslint/eslint-plugin": "^8.48.0",
 		"@typescript-eslint/parser": "^8.48.0",
 		"babel-loader": "^10.0.0",
@@ -31,15 +33,19 @@
 		"turbo": "^2.6.1",
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.48.0",
+		"vite": "^7.3.1",
+		"vite-plugin-singlefile": "^2.3.0",
 		"webpack": "^5.103.0",
 		"webpack-cli": "^6.0.1",
 		"zep-script": "0.16.2"
 	},
 	"dependencies": {
-		"terser-webpack-plugin": "^5.3.14"
+		"preact": "^10.28.4",
+		"terser-webpack-plugin": "^5.3.14",
+		"zustand": "^5.0.11"
 	},
 	"lint-staged": {
-		"*.ts": [
+		"*.{ts,tsx}": [
 			"eslint --fix",
 			"prettier --write"
 		]

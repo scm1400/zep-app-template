@@ -1,0 +1,42 @@
+:root {
+	/* Colors - Primary */
+	--color-primary: #6758ff;
+	--color-primary-hover: #5246cc;
+	--color-primary-light: #f8f7ff;
+
+	/* Colors - Text */
+	--color-text: #27262e;
+	--color-text-secondary: #666666;
+	--color-text-on-primary: #ffffff;
+
+	/* Colors - Background */
+	--color-bg: #ffffff;
+	--color-bg-overlay: rgba(0, 0, 0, 0.24);
+
+	/* Colors - Border */
+	--color-border: rgba(28, 27, 31, 0.04);
+	--color-border-light: #dddddd;
+
+	/* Spacing */
+	--space-xs: 4px;
+	--space-sm: 8px;
+	--space-md: 12px;
+	--space-lg: 16px;
+	--space-xl: 20px;
+	--space-2xl: 24px;
+
+	/* Border Radius */
+	--radius-sm: 4px;
+	--radius-md: 8px;
+	--radius-lg: 16px;
+
+	/* Shadows */
+	--shadow-card: 0px 4px 8px 3px rgba(42, 39, 65, 0.1);
+
+	/* Font Sizes */
+	--font-xs: 11px;
+	--font-sm: 12px;
+	--font-md: 14px;
+	--font-lg: 19px;
+	--font-xl: 24px;
+}

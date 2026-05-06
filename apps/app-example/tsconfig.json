@@ -8,6 +8,6 @@
 		"typeRoots": ["../../types", "../../node_modules/@types"],
 		"types": ["zep-script"]
 	},
-	"include": ["main.ts", "../../libs/**/*", "../../types/**/*"],
+	"include": ["main.ts", "src/**/*", "../../libs/**/*", "../../types/**/*"],
 	"exclude": ["node_modules"]
 }
